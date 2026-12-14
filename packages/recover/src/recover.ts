@@ -64,7 +64,7 @@ export interface RecoverOptions extends ServerOptions {
   dryRun?: boolean
   /**
    * Second step: read the node's channel monitors from VSS to find force-closed channels with
-   * per-channel keys (older SDKs). Default: the MoneyDevKit VSS for the network. `false` skips it.
+   * per-channel keys (older SDKs). Default: the moneydevkit VSS for the network. `false` skips it.
    */
   vss?: { url?: string } | false
   /** Progress lines (no secrets). */

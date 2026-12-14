@@ -1,5 +1,5 @@
 /**
- * Read a merchant node's channel monitors from MoneyDevKit's VSS, the way ldk-node writes them
+ * Read a merchant node's channel monitors from moneydevkit's VSS, the way ldk-node writes them
  * (vss-client-ng 0.4 + ldk-node VssStore). Everything is decrypted locally with keys from the mnemonic.
  *
  * - store id: sha256(mnemonic phrase), hex (lightning-js `derive_vss_identifier`)

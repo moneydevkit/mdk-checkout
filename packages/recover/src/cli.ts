@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * mdk-recover: sweep a MoneyDevKit node's on-chain funds to an address you own.
+ * mdk-recover: sweep a moneydevkit node's on-chain funds to an address you own.
  *
  *   npx @moneydevkit/recover --to bc1q...     # reads MDK_MNEMONIC from env, .env.local or .env
  */
@@ -11,7 +11,7 @@ import { backendFor, broadcastChecked, parseNetwork, recover, serverFromEnv } fr
 
 const HELP = `Usage: npx @moneydevkit/recover [--to <address>] [--dry-run] [--yes]
 
-Finds every bitcoin your MoneyDevKit node can still claim and sends all of it to <address>.
+Finds every bitcoin your moneydevkit node can still claim and sends all of it to <address>.
 Run it in the folder of your app: MDK_MNEMONIC is read from the environment, .env.local or .env.
 The mnemonic never leaves this machine: keys are derived and the transaction signed locally.
 

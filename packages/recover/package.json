@@ -1,7 +1,7 @@
 {
   "name": "@moneydevkit/recover",
-  "version": "0.1.0",
-  "description": "Recover a MoneyDevKit merchant node's on-chain funds using only its mnemonic",
+  "version": "0.1.1",
+  "description": "Recover a moneydevkit merchant node's on-chain funds using only its mnemonic",
   "type": "module",
   "bin": {
     "mdk-recover": "dist/cli.js"

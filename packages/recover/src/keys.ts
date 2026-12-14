@@ -1,5 +1,5 @@
 /**
- * Every key a MoneyDevKit merchant node can receive on-chain funds to, derived from its mnemonic.
+ * Every key a moneydevkit merchant node can receive on-chain funds to, derived from its mnemonic.
  *
  * Matches @moneydevkit/lightning-js (ldk-node):
  * - On-chain wallet: BIP84 from the BIP39 seed, no passphrase. Cooperative closes and the

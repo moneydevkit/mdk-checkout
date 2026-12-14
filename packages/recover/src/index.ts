@@ -1,4 +1,4 @@
-/** @moneydevkit/recover: recover a MoneyDevKit merchant node's on-chain funds from its mnemonic. */
+/** @moneydevkit/recover: recover a moneydevkit merchant node's on-chain funds from its mnemonic. */
 export {
   recover,
   parseNetwork,
